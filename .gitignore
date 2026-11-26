@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# virtual environment
+.venv/
+venv/
+
+# secrets (never upload the API key)
+.env
+
+# editor and macOS files
+.idea/
+.vscode/
+.DS_Store

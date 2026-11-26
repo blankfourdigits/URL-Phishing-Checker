@@ -1,0 +1,15 @@
+[
+    {
+        "url": "https://olat.vcrp.de/dmz/",
+        "date": "2026-11-26",
+        "time": "12:25:55",
+        "verdict": "PROBABLY SAFE",
+        "counts": {
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 59,
+            "undetected": 33,
+            "timeout": 0
+        }
+    }
+]
