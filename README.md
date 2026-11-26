@@ -7,7 +7,7 @@ A command-line tool that checks a link with VirusTotal and shows a simple verdic
 
 ## Demo
 
-[▶ Watch the demo video (demo.mp4)](demo.mp4)
+https://github.com/user-attachments/assets/72d5dbad-1e60-40f2-a233-50a2aa5f24bc
 
 The video shows a complete run (checking a link and saving the result)
 and one handled error (an invalid link).
