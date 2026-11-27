@@ -3,7 +3,6 @@
 A command-line tool that checks a link with VirusTotal and shows a simple verdict
 (DANGEROUS, SUSPICIOUS or PROBABLY SAFE) with one sentence of advice.
 
-**Team:** Tim, Taimi, Lydia, John
 
 ## Demo
 
