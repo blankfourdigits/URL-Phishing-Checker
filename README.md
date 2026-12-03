@@ -142,3 +142,5 @@ Expected output: `All 7 tests passed.`
 - **Plain text log.** `results.json` is not protected; anyone with access to the
   computer can read which links were checked.
 - **No automated tests for `vt_client.py`**, because it needs the live API.
+
+AI was used for translation
